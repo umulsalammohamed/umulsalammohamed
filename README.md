@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Umul Salam Mohamed 👋
 
-<!--
-**umulsalammohamed/umulsalammohamed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Microsoft Certified: Azure Fundamentals (AZ-900) | PLP Software Engineering Student**
 
-Here are some ideas to get you started:
+I'm a cloud and data enthusiast based in Garissa, Kenya, building practical projects in Microsoft Azure, Python, and data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm working on
+- Deploying cloud infrastructure with Azure Bicep and App Service
+- Building data analysis projects with Python, Pandas, and SQL
+- Learning AI in software engineering at Power Learn Project (PLP)
+
+### 🛠️ Tech Stack
+`Microsoft Azure` `Python` `SQL` `Pandas` `HTML` `CSS` `JavaScript` `Git & GitHub` `Bicep`
+
+### 📫 Connect with me
+- Portfolio: https://umulsalammohamed.github.io
+- Location: Garissa, Kenya
